@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề thi thử THPT Sở Đồng Nai 2026 - Bản Đầy Đủ 40 Câu</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; max-width: 950px; margin: 0 auto; padding: 20px; background-color: #f0f2f5; color: #333; }
+        .page { display: none; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .active { display: block; }
+        h1, h2 { color: #1a73e8; text-align: center; text-transform: uppercase; margin-bottom: 10px; }
+        .section-title { color: #e67e22; font-weight: bold; border-bottom: 2px solid #e67e22; padding-bottom: 5px; margin: 30px 0 15px 0; text-transform: uppercase; }
+        .passage { background: #f8f9fa; border-left: 6px solid #1a73e8; padding: 20px; margin: 20px 0; white-space: pre-wrap; text-align: justify; border-radius: 0 8px 8px 0; }
+        .question { margin-bottom: 30px; padding: 15px; border-bottom: 1px solid #eee; }
+        .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+        .option { padding: 12px; border: 2px solid #e0e0e0; border-radius: 8px; cursor: pointer; transition: all 0.2s; background: #fff; }
+        .option:hover:not(.locked) { border-color: #1a73e8; background: #f1f7fe; }
+        .correct { background-color: #d4edda !important; border-color: #28a745 !important; color: #155724; font-weight: bold; }
+        .incorrect { background-color: #f8d7da !important; border-color: #dc3545 !important; color: #721c24; }
+        .locked { cursor: default; pointer-events: none; opacity: 0.9; }
+        .nav-btns { display: flex; justify-content: space-between; margin-top: 30px; }
+        button { padding: 12px 25px; cursor: pointer; background-color: #1a73e8; color: white; border: none; border-radius: 6px; font-weight: bold; font-size: 16px; }
+        button:hover { background-color: #1557b0; }
+        input[type="text"] { width: 100%; padding: 12px; margin: 15px 0; border: 2px solid #ddd; border-radius: 6px; font-size: 16px; box-sizing: border-box; }
+        .full-text-box { background: #fffde7; padding: 15px; border: 1px dashed #fbc02d; border-radius: 8px; margin-top: 10px; font-size: 0.95em; line-height: 1.8; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div id="page-welcome" class="page active">
+        <h1>SỞ GIÁO DỤC VÀ ĐÀO TẠO ĐỒNG NAI</h1>
+        <h2>ĐỀ THI THỬ TỐT NGHIỆP THPT 2026</h2>
+        <div style="margin-top: 50px; text-align: center;">
+            <p>Vui lòng nhập họ tên học sinh để bắt đầu bài thi:</p>
+            <input type="text" id="student-name" placeholder="Họ và tên của bạn...">
+            <button onclick="startQuiz()" style="width: 200px; margin-top: 10px;">BẮT ĐẦU</button>
+        </div>
+    </div>
+
+    <div id="page-1" class="page">
+        <div class="section-title">PHẦN I. ĐỌC HIỂU (CÂU 1-8)</div>
+        <div class="passage">
+Many extinct species from passenger pigeons to woolly mammoths may now be reclassified as "bodily, but not genetically, extinct", since their DNA can still be recovered from fossil specimens up to 200,000 years old. Developments in genetic technology may one day help bring <b>such animals</b> back to life. Only species whose DNA is too old to recover, such as dinosaurs, should be regarded as truly extinct.
+
+The attempt to bring vanished creatures back to life will be expensive, technically difficult, and time-consuming, with no guarantee of success, so what makes it worthwhile? <u>That something as final as extinction might be reversed, so that mammoths and passenger pigeons could be seen alive again, evokes the awe and wonder that drive all conservation at its deepest level.</u>
+
+Furthermore, the same logic underlying initiatives to protect endangered species applies to de-extinction plans: to restore and preserve biodiversity, advance scientific knowledge, and undo previous destruction. In this sense, resurrected species could become beacons of hope. While close examination of extinct species' genomes can <b>speak volumes</b> about what made them vulnerable in the first place, living specimens would reveal even more. De-extinction techniques would also be directly applicable to critically endangered species, helping restore their genetic diversity.
+
+Lastly, as some extinct species once played vital roles in their ecosystems, bringing them back could also revive ecological richness and inspire wider conservation. If de-extinction succeeds, today's young people will have a chance to experience the return of some remarkable creatures in their lifetime — an experience that may define their generation's attitude to the natural world and conservation. Given the number of species that have died out over the last 10,000 years due to manmade destruction, some resurrection and a measure of redemption are <b>in order</b>.
+        </div>
+
+        <div class="question" data-ans="A"><p><b>Question 1.</b> The phrase "<b>such animals</b>" in paragraph 1 refers to</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Bodily, but not genetically, extinct species</div><div class="option" onclick="check(this, 'B')">B. All extinct species</div><div class="option" onclick="check(this, 'C')">C. Genetically, but not bodily, extinct species</div><div class="option" onclick="check(this, 'D')">D. Truly extinct species</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 2.</b> Which of the following is NOT mentioned in paragraph 2 as a difficulty facing de-extinction efforts?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. The high costs</div><div class="option" onclick="check(this, 'B')">B. The emotional commitment</div><div class="option" onclick="check(this, 'C')">C. The uncertainty of success</div><div class="option" onclick="check(this, 'D')">D. The lengthy research process</div></div></div>
+        <div class="question" data-ans="C"><p><b>Question 3.</b> Which of the following best paraphrases the <u>underlined sentence</u> in paragraph 2?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. The prospect of reviving extinct species is motivated by conservationists' feelings of amazement and admiration.</div><div class="option" onclick="check(this, 'B')">B. The idea that extinct species could be revived and observed again comes from awe-inspiring conservation.</div><div class="option" onclick="check(this, 'C')">C. The thought of undoing extinction stirs up a profound emotional response that lies at the heart of conservation.</div><div class="option" onclick="check(this, 'D')">D. The likelihood of bringing vanished species back to life is a powerfully emotional one for many conservationists.</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 4.</b> The phrase "<b>speak volumes</b>" in paragraph 3 is OPPOSITE in meaning to</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Conceal</div><div class="option" onclick="check(this, 'B')">B. Indicate</div><div class="option" onclick="check(this, 'C')">C. Demonstrate</div><div class="option" onclick="check(this, 'D')">D. Show</div></div></div>
+        <div class="question" data-ans="C"><p><b>Question 5.</b> Which of the following is TRUE according to paragraph 3?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. The usefulness of de-extinction technology remains limited to critically endangered species.</div><div class="option" onclick="check(this, 'B')">B. Revived extinct specimens could provide fewer genetic insights than could their fossil specimens.</div><div class="option" onclick="check(this, 'C')">C. The aims of wildlife conservationists and of those seeking to revive extinct species are similar.</div><div class="option" onclick="check(this, 'D')">D. Reviving ecologically important extinct species would have little impact on regional conservation.</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 6.</b> The phrase "<b>in order</b>" in paragraph 4 is closest in meaning to</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Hopeful</div><div class="option" onclick="check(this, 'B')">B. Fitting</div><div class="option" onclick="check(this, 'C')">C. Typical</div><div class="option" onclick="check(this, 'D')">D. Corrective</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 7.</b> Which paragraph explains the basis for redefining certain extinct species?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Paragraph 1</div><div class="option" onclick="check(this, 'B')">B. Paragraph 3</div><div class="option" onclick="check(this, 'C')">C. Paragraph 2</div><div class="option" onclick="check(this, 'D')">D. Paragraph 4</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 8.</b> Which paragraph links many past extinctions to human activity?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Paragraph 3</div><div class="option" onclick="check(this, 'B')">B. Paragraph 2</div><div class="option" onclick="check(this, 'C')">C. Paragraph 1</div><div class="option" onclick="check(this, 'D')">D. Paragraph 4</div></div></div>
+        <div class="nav-btns"><span></span><button onclick="nextPage(2)">Tiếp theo</button></div>
+    </div>
+
+    <div id="page-2" class="page">
+        <div class="section-title">PHẦN II. QUẢNG CÁO (CÂU 9-14)</div>
+        <div class="passage">
+<b>Love English? Become a Tutor and Help Students Succeed!</b>
+
+The College of Education is looking for enthusiastic and capable tutors to support our students in (9) ____ their English to the next level. This is a wonderful opportunity for individuals who are passionate about teaching and eager to work in (10) ____.
+
+Job responsibilities include leading small-group or one-to-one tutoring sessions; helping students improve their reading, writing, speaking, and listening skills; and providing feedback (11) ____ assignments and language use.
+
+Applicants (12) ____ have a strong grasp of English, good communication skills, and at least a bachelor's degree in English, Education, Linguistics, or (13) ____ related fields. Tutors may work up to 18 hours per week. Entry-level salary is $20 per hour, depending on qualifications and experience. (14) ____ is given to those with prior tutoring or teaching experience.
+        </div>
+        <div class="question" data-ans="B"><p><b>Question 9.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Holding</div><div class="option" onclick="check(this, 'B')">B. Taking</div><div class="option" onclick="check(this, 'C')">C. Turning</div><div class="option" onclick="check(this, 'D')">D. Changing</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 10.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. College dynamic environment</div><div class="option" onclick="check(this, 'B')">B. Dynamic environment college</div><div class="option" onclick="check(this, 'C')">C. Environment dynamic college</div><div class="option" onclick="check(this, 'D')">D. Dynamic college environment</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 11.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. With</div><div class="option" onclick="check(this, 'B')">B. At</div><div class="option" onclick="check(this, 'C')">C. In</div><div class="option" onclick="check(this, 'D')">D. On</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 12.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Can</div><div class="option" onclick="check(this, 'B')">B. Should</div><div class="option" onclick="check(this, 'C')">C. Might</div><div class="option" onclick="check(this, 'D')">D. May</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 13.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Another</div><div class="option" onclick="check(this, 'B')">B. Every</div><div class="option" onclick="check(this, 'C')">C. Others</div><div class="option" onclick="check(this, 'D')">D. Other</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 14.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Preference</div><div class="option" onclick="check(this, 'B')">B. Preferably</div><div class="option" onclick="check(this, 'C')">C. Prefer</div><div class="option" onclick="check(this, 'D')">D. Preferable</div></div></div>
+        <div class="nav-btns"><button onclick="nextPage(1)">Quay lại</button><button onclick="nextPage(3)">Tiếp theo</button></div>
+    </div>
+
+    <div id="page-3" class="page">
+        <div class="section-title">PHẦN III. SẮP XẾP CÂU / ĐOẠN VĂN (CÂU 15-19)</div>
+        
+        <div class="question" data-ans="D"><p><b>Question 15.</b> Mark the best arrangement of utterances to make a meaningful exchange:</p>
+            <div class="full-text-box">
+                a. Student: Thanks! Do I need to bring any ID to collect it?<br>
+                b. Staff: If it's been found, it'll be at the Lost Property desk beside the main office.<br>
+                c. Student: Excuse me, where should I check if I've lost my student card?
+            </div>
+            <div class="options"><div class="option" onclick="check(this, 'A')">A. b-c-a</div><div class="option" onclick="check(this, 'B')">B. a-c-b</div><div class="option" onclick="check(this, 'C')">C. c-a-b</div><div class="option" onclick="check(this, 'D')">D. c-b-a</div></div>
+        </div>
+
+        <div class="question" data-ans="D"><p><b>Question 16.</b> Mark the best arrangement of utterances to make a meaningful exchange:</p>
+            <div class="full-text-box">
+                a. Mai: Okay I'll do that now, and I'll follow up by phone in the morning if I don't hear back.<br>
+                b. Hickson: Don't panic. Did it close completely, or is there a "late submission" option?<br>
+                c. Mai: Oh no! I think I missed the club application deadline - the portal won't accept my file.<br>
+                d. Hickson: Then email the club coordinator tonight, attach the draft and the screenshot, and ask if she'll accept it with a time-stamp.<br>
+                e. Mai: The portal says the deadline passed at midnight, but I have the form ready and a screenshot of the error.
+            </div>
+            <div class="options"><div class="option" onclick="check(this, 'A')">A. c-d-e-b-a</div><div class="option" onclick="check(this, 'B')">B. e-d-c-b-a</div><div class="option" onclick="check(this, 'C')">C. e-b-c-d-a</div><div class="option" onclick="check(this, 'D')">D. c-b-e-d-a</div></div>
+        </div>
+
+        <div class="question" data-ans="C"><p><b>Question 17.</b> Mark the best arrangement for a meaningful letter:</p>
+            <div class="full-text-box">
+                <b>Dear Reservations Team,</b><br>
+                a. Because my flight was rescheduled, I now need to check in on 19 February after 23:00 while keeping the same room type and breakfast included, if possible.<br>
+                b. I'm writing about booking HCM92144 under Linh Tran for 18-20 February, a double room with breakfast, for me and my mother.<br>
+                c. Once you confirm, I'll update my travel plans, share my arrival time with the front desk, and pay any difference immediately.<br>
+                d. Could you confirm the revised total price, any change fee, and whether late check-in can be arranged?<br>
+                e. If the dates cannot be adjusted, please tell me the best cancellation option under your policy so I can decide today.
+            </div>
+            <div class="options"><div class="option" onclick="check(this, 'A')">A. b-a-c-d-e</div><div class="option" onclick="check(this, 'B')">B. a-b-d-c-e</div><div class="option" onclick="check(this, 'C')">C. b-a-d-e-c</div><div class="option" onclick="check(this, 'D')">D. a-c-d-b-e</div></div>
+        </div>
+
+        <div class="question" data-ans="B"><p><b>Question 18.</b> Mark the best arrangement of sentences to make a meaningful story:</p>
+            <div class="full-text-box">
+                a. Fortunately, a stranger spotted my wallet on the pavement near the crossing and then ran after me, calling out to get my attention.<br>
+                b. At the bus stop, my stomach dropped: my wallet was gone, along with my ID and the week's cash.<br>
+                c. Now I keep an emergency card tucked in my case, and I'm far quicker to return a lost item instead of walking past.<br>
+                d. That frantic dash from the office 15 minutes ago suddenly made sense, as I'd been juggling my phone, a tote bag and my keys, barely watching where I stepped.<br>
+                e. I tried to press a small tip into his hand, but he smilingly refused and told me to do the same for someone else one day.
+            </div>
+            <div class="options"><div class="option" onclick="check(this, 'A')">A. b-d-c-a-e</div><div class="option" onclick="check(this, 'B')">B. b-d-a-e-c</div><div class="option" onclick="check(this, 'C')">C. b-a-c-d-e</div><div class="option" onclick="check(this, 'D')">D. b-a-e-d-c</div></div>
+        </div>
+
+        <div class="question" data-ans="B"><p><b>Question 19.</b> Mark the best arrangement of sentences to make a meaningful text about Timur Gareyev:</p>
+            <div class="full-text-box">
+                a. But that is not the hard part, for while his challengers will play the games as normal, Gareyev himself will be blindfolded.<br>
+                b. In the hope of understanding how Gareyev and others like him can perform such extraordinary mental tasks, researchers have called him in for tests and are now analyzing the results.<br>
+                c. Next month, a chess player named Timur Gareyev will take on nearly 50 opponents at once.<br>
+                d. Gareyev's impressive ability, however, has drawn interest from beyond the chess-playing community.<br>
+                e. Even by world record standards, it sets a high bar for human performance, and the skill has become Gareyev's brand: he calls himself the Blindfold King.
+            </div>
+            <div class="options"><div class="option" onclick="check(this, 'A')">A. c-e-a-d-b</div><div class="option" onclick="check(this, 'B')">B. c-a-e-d-b</div><div class="option" onclick="check(this, 'C')">C. c-a-d-b-e</div><div class="option" onclick="check(this, 'D')">D. a-c-e-d-b</div></div>
+        </div>
+        <div class="nav-btns"><button onclick="nextPage(2)">Quay lại</button><button onclick="nextPage(4)">Tiếp theo</button></div>
+    </div>
+
+    <div id="page-4" class="page">
+        <div class="section-title">PHẦN IV. BLOG POST (CÂU 20-25) & ĐỌC HIỂU (CÂU 26-35)</div>
+        <div class="passage">
+<b>Tales by Chapter: A memorable new restaurant opening</b>
+
+Plant-based eating in Vietnam has long been connected to thuần chay food rooted in religious (20) ____, eaten on specific days, and prepared and presented simply. Tales by Chapter is the first restaurant in Ho Chi Minh City to challenge that idea directly - not by rejecting tradition, (21) ____ by reimagining it entirely.
+
+Before sitting down at your table, you can already see the restaurant's creative (22) ____ in the entry hall, where food projects are displayed like artworks. Ingredients often (23) ____ away, such as beet skins, tomato pulp, and vegetable offcuts, reappear transformed into edible leathers. At the heart of the restaurant is Chef Quoc Hung, (24) ____ mission is to handle vegetables with such skill that their (25) ____ flavors shine through.
+        </div>
+        <div class="question" data-ans="C"><p><b>Question 20.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Action</div><div class="option" onclick="check(this, 'B')">B. Task</div><div class="option" onclick="check(this, 'C')">C. Practice</div><div class="option" onclick="check(this, 'D')">D. Exercise</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 21.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Nor</div><div class="option" onclick="check(this, 'B')">B. But</div><div class="option" onclick="check(this, 'C')">C. And</div><div class="option" onclick="check(this, 'D')">D. So</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 22.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Vision</div><div class="option" onclick="check(this, 'B')">B. Scenario</div><div class="option" onclick="check(this, 'C')">C. Situation</div><div class="option" onclick="check(this, 'D')">D. Look</div></div></div>
+        <div class="question" data-ans="C"><p><b>Question 23.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Threw</div><div class="option" onclick="check(this, 'B')">B. Throw</div><div class="option" onclick="check(this, 'C')">C. Thrown</div><div class="option" onclick="check(this, 'D')">D. Throwing</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 24.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Whose</div><div class="option" onclick="check(this, 'B')">B. Which</div><div class="option" onclick="check(this, 'C')">C. Whom</div><div class="option" onclick="check(this, 'D')">D. Who</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 25.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Accurate</div><div class="option" onclick="check(this, 'B')">B. Correct</div><div class="option" onclick="check(this, 'C')">C. Right</div><div class="option" onclick="check(this, 'D')">D. True</div></div></div>
+
+        <div class="section-title">ĐỌC HIỂU (PASSAGE 2)</div>
+        <div class="passage">
+The secret of economic success is innovation. What, then, is the secret of innovation? A look at the red-hot market for grey cells is revealing. Success seems increasingly dependent not on firms but on the brilliance, creativity, and drive of a small cadre of exceptional individuals — for whom companies and institutions worldwide must compete if they want to lead in such fields as technology, finance, and science.
+
+Across sectors, the rewards for the new superstars are growing, too. Many programmers and recording artists in their 20s now command seven-, eight- or even nine-figure salaries. Similarly, in the legal profession, earnings now increasingly flow to the top <b>ones</b> at elite firms, who massively outperform their counterparts at second-tier firms.
+
+The rising premium on talent is due chiefly to recent technologies: vast computing resources help investors transform their skills into greater profits. [I] And from a corporate perspective, the potential rewards for winning the race are so enormous that they turn even the most extravagant individual salary into a rounding error. Technology, especially artificial intelligence (AI), will further extend the dominance of top performers.
+
+[II] However, the real irony is that much of the brainpower essential for national prosperity remains untapped. Despite the world's vast <b>reservoir</b> of talent, too few people are achieving their potential, owing perhaps to financial hardships or limited access to higher education. When this is the case, the result is a tragic waste of human gifts. [III]
+
+Fortunately, the remedy is well within sight. To attract talent from abroad, countries need to remove immigration barriers. Domestically, policymakers should support talent-spotting programmes and give those who show early promise the education and funding they need to flourish. [IV]
+        </div>
+        <div class="question" data-ans="C"><p><b>Question 26.</b> The phrase "red-hot market for grey cells" in paragraph 1 serves to</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Emphasize the increasing competitiveness of the intellectual world</div><div class="option" onclick="check(this, 'B')">B. Explain the secretive nature of successful economic innovation</div><div class="option" onclick="check(this, 'C')">C. Stress the high demand and value placed on human brainpower</div><div class="option" onclick="check(this, 'D')">D. Highlight the extent of talented people's influence on the world economy</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 27.</b> Which of the following best summarizes paragraph 1?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. A select few highly gifted individuals appear to be increasingly central to innovation and success.</div><div class="option" onclick="check(this, 'B')">B. Exceptional talent has become highly sought after by organizations globally.</div><div class="option" onclick="check(this, 'C')">C. Increasingly, companies have to compete to attract exceptionally gifted individuals.</div><div class="option" onclick="check(this, 'D')">D. Organizations recognize the potential of remarkably talented people for successful innovation.</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 28.</b> The word "<b>ones</b>" in paragraph 2 refers to</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Elite firms</div><div class="option" onclick="check(this, 'B')">B. Earnings</div><div class="option" onclick="check(this, 'C')">C. Second-tier firms</div><div class="option" onclick="check(this, 'D')">D. Lawyers</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 29.</b> Which best paraphrases: <u>"And from a corporate perspective, the potential rewards for winning the race are so enormous that they turn even the most extravagant individual salary into a rounding error."</u></p><div class="options"><div class="option" onclick="check(this, 'A')">A. For firms, the substantial gains make even the highest salary seem negligible.</div><div class="option" onclick="check(this, 'B')">B. Huge rewards of winning outweigh the largest pay package given to individuals.</div><div class="option" onclick="check(this, 'C')">C. Companies can offset lavish pay by beating the competition and securing rewards.</div><div class="option" onclick="check(this, 'D')">D. Financial benefits justify mistakenly offering high salaries.</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 30.</b> The word "<b>reservoir</b>" in paragraph 3 can be best replaced by</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Block</div><div class="option" onclick="check(this, 'B')">B. Store</div><div class="option" onclick="check(this, 'C')">C. Composition</div><div class="option" onclick="check(this, 'D')">D. Mixture</div></div></div>
+        <div class="question" data-ans="A"><p><b>Question 31.</b> Which is mentioned in paragraph 4 as a way to attract or nurture talent?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Facilitate the entry of talented foreigners</div><div class="option" onclick="check(this, 'B')">B. Reform existing educational policies</div><div class="option" onclick="check(this, 'C')">C. Launch projects to identify talent promptly</div><div class="option" onclick="check(this, 'D')">D. Offer financial rewards to talented youths</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 32.</b> All of the following may hinder talented people from fulfilling their potential EXCEPT</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Money problems</div><div class="option" onclick="check(this, 'B')">B. The overwhelming influence of top performers</div><div class="option" onclick="check(this, 'C')">C. The lack of institutional backing</div><div class="option" onclick="check(this, 'D')">D. Difficulty pursuing advanced education</div></div></div>
+        <div class="question" data-ans="C"><p><b>Question 33.</b> Where does <i>"Talent, thus, will become even more vital as the engine of progress."</i> fit best?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. [iii]</div><div class="option" onclick="check(this, 'B')">B. [iv]</div><div class="option" onclick="check(this, 'C')">C. [ii]</div><div class="option" onclick="check(this, 'D')">D. [i]</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 34.</b> Which of the following CANNOT be inferred from the passage?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. The possibility of underusing talent is not limited to poor countries alone.</div><div class="option" onclick="check(this, 'B')">B. The widening income gap in skilled professions results from a disproportionate reward system.</div><div class="option" onclick="check(this, 'C')">C. High rates of productivity are essential to economic well-being when worker numbers stop rising.</div><div class="option" onclick="check(this, 'D')">D. Technological advances are largely responsible for current massive payoffs.</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 35.</b> Which of the following best summarizes the passage?</p><div class="options"><div class="option" onclick="check(this, 'A')">A. Talented individuals are an integral yet underused component of successful innovation.</div><div class="option" onclick="check(this, 'B')">B. Many talented individuals utilize technology to generate more income.</div><div class="option" onclick="check(this, 'C')">C. Many talented individuals remain undiscovered and government must address this.</div><div class="option" onclick="check(this, 'D')">D. As talent assumes a role in the global economy, it is in many countries' best interests not to leave talent unexploited.</div></div></div>
+        <div class="nav-btns"><button onclick="nextPage(3)">Quay lại</button><button onclick="nextPage(5)">Tiếp theo</button></div>
+    </div>
+
+    <div id="page-5" class="page">
+        <div class="section-title">PHẦN V. CIGARETTE LITTER (CÂU 36-40)</div>
+        <div class="passage">
+With smokers flicking an estimated 4.5 trillion cigarette butts into the environment each year, it is time to take a firmer stand against this toxin-laden form of litter. These butts are essentially small toxic waste sites containing harmful chemicals and heavy metals. Especially problematic are the plastic filters found on many cigarettes, (36) ____. In fact, the filters accumulate toxins and can release chemicals for a decade. As millions end up on sidewalks, tobacco waste carries a high potential for contamination: (37) ____ during coastal cleanups, accounting for 19 percent to 38 percent of the global total.
+
+(38) ____. This is because discarded cigarette ends are not usually classified in the same way as other forms of toxic waste. Thus, reducing the threat will require new environmental measures. Gentler approaches could include (39) ____ their cigarette butts into waste bins. At the same time, more far-reaching regulation should also be considered. Governments could ban filtered cigarettes, for instance, or require tobacco companies to take back their waste. (40) ____.
+        </div>
+        <div class="question" data-ans="A"><p><b>Question 36.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Which manufacturers have long falsely claimed make smoking safer</div><div class="option" onclick="check(this, 'B')">B. Which manufacturers have long falsely claimed making smoking safer</div><div class="option" onclick="check(this, 'C')">C. These have long been falsely claimed by manufacturers making smoking safer</div><div class="option" onclick="check(this, 'D')">D. Manufacturers have long falsely claimed them to make smoking safer</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 37.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Otherwise, cigarette litter is the largest single category of trash to be collected</div><div class="option" onclick="check(this, 'B')">B. In other words, the single largest category of trash to collect is cigarette litter</div><div class="option" onclick="check(this, 'C')">C. In contrast, the largest single collected category of trash is cigarette litter</div><div class="option" onclick="check(this, 'D')">D. Indeed, cigarette litter is the single largest category of trash collected</div></div></div>
+        <div class="question" data-ans="B"><p><b>Question 38.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Despite being worrying, the issue has always not been treated as an environmental priority</div><div class="option" onclick="check(this, 'B')">B. Worrying though the issue is, it has not always been treated as an environmental priority</div><div class="option" onclick="check(this, 'C')">C. While worrying, not always has the issue been prioritized for environmental treatment</div><div class="option" onclick="check(this, 'D')">D. Although the issue is worrying, it has always not been prioritized for environmental treatment</div></div></div>
+        <div class="question" data-ans="D"><p><b>Question 39.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Using both advertisements to educate smokers about the risks and persuading them into putting</div><div class="option" onclick="check(this, 'B')">B. Both using advertisements to educate smokers about the risks and to persuade them to put</div><div class="option" onclick="check(this, 'C')">C. Using advertisements both to educate smokers and to persuade them into putting</div><div class="option" onclick="check(this, 'D')">D. Using advertisements to both educate smokers về risks và persuade them to put</div></div></div>
+        <div class="question" data-ans="C"><p><b>Question 40.</b></p><div class="options"><div class="option" onclick="check(this, 'A')">A. Even environmental groups sue for ecological damages</div><div class="option" onclick="check(this, 'B')">B. Even ecological damages will be sued by environmental groups</div><div class="option" onclick="check(this, 'C')">C. Environmental groups could even sue for ecological damages</div><div class="option" onclick="check(this, 'D')">D. Environmental groups even might sue for ecological damages</div></div></div>
+
+        <div class="nav-btns"><button onclick="nextPage(4)">Quay lại</button><button onclick="finishExam()">NỘP BÀI</button></div>
+    </div>
+
+    <div id="page-result" class="page">
+        <h1>KẾT QUẢ BÀI THI</h1>
+        <div id="result-display" style="text-align: center; font-size: 24px; margin-top: 30px;"></div>
+        <div style="text-align: center; margin-top: 50px;">
+            <button onclick="location.reload()">LÀM LẠI</button>
+        </div>
+    </div>
+
+    <script>
+        let score = 0;
+        let studentName = "";
+        let answeredQuestions = new Set();
+        const totalQ = 40;
+
+        function startQuiz() {
+            studentName = document.getElementById('student-name').value;
+            if(!studentName) { alert("Vui lòng nhập tên!"); return; }
+            nextPage(1);
+        }
+
+        function nextPage(num) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-' + num).classList.add('active');
+            window.scrollTo(0,0);
+        }
+
+        function check(element, choice) {
+            let qDiv = element.closest('.question');
+            let qId = qDiv.querySelector('b').innerText;
+            if(answeredQuestions.has(qId)) return;
+            let correctAns = qDiv.getAttribute('data-ans');
+            answeredQuestions.add(qId);
+            if(choice === correctAns) {
+                element.classList.add('correct');
+                score++;
+            } else {
+                element.classList.add('incorrect');
+            }
+            qDiv.querySelectorAll('.option').forEach(opt => opt.classList.add('locked'));
+        }
+
+        function finishExam() {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-result').classList.add('active');
+            let finalPoint = (score / totalQ) * 10;
+            document.getElementById('result-display').innerHTML = `
+                <p>Học sinh: <b>${studentName}</b></p>
+                <p>Số câu trả lời đúng: <b>${score} / ${totalQ}</b></p>
+                <p style="font-size: 35px; color: #1a73e8;">ĐIỂM HỆ 10: <b>${finalPoint.toFixed(2)}</b></p>
+            `;
+        }
+    </script>
+</body>
+</html>
